@@ -1,4 +1,4 @@
-# Análisis paramétrico y optimización de una configuración de alas *tandem wing* para un UAV
+# Análisis paramétrico y optimización de una configuración alar para un UAV tipo "tandem wing"
 
 Scripts del Trabajo de Fin de Grado de **Guillermo Novalbos Cachazo** (Grado en Ingeniería Aeroespacial en Vehículos Aeroespaciales, Escuela de Ingeniería de Fuenlabrada, Universidad Rey Juan Carlos, curso 2026/2027). Tutor: Pablo Solano López.
 
